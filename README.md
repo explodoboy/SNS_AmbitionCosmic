@@ -1,0 +1,1 @@
+Note: I commissioned another developer for all C#; I did not write the Harmony patches. Most XML and textures are original works, barring modified Science Never Stops (the forked mod) code and modified vanilla textures.
